@@ -1,5 +1,5 @@
 requests>=2.34.2,<3
 geopandas>=1.2.0,<2
 shapely>=2.2.0,<3
-pyarrow>=26.0.0
+pyarrow>=26.0.1
 pytest>=9.2.0

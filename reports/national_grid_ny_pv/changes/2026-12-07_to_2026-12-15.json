@@ -1,0 +1,40 @@
+{
+  "source_id": "national_grid_ny_pv",
+  "old_snapshot": "2026-12-07.parquet",
+  "new_snapshot": "2026-12-15.parquet",
+  "old_rows": 452342,
+  "new_rows": 452239,
+  "added": 0,
+  "removed": 103,
+  "geometry_changed": 217,
+  "capacity_increased": 0,
+  "capacity_decreased": 0,
+  "newly_analyzed": 0,
+  "analysis_removed": 0,
+  "feeders_refreshed": 0,
+  "other_attributes_changed": 513,
+  "most_changed_columns": {
+    "gridforce_feeder_url": 299,
+    "Shape_Length": 216
+  },
+  "feeders_losing_capacity": [],
+  "examples": {
+    "added": [],
+    "removed": [
+      "1129709057#0",
+      "1290231140#0",
+      "1401540211#0",
+      "15225459#0",
+      "15225489#0"
+    ],
+    "geometry_changed": [
+      "17571664#0",
+      "856486026#0",
+      "669790382#0",
+      "807879550#0",
+      "538536993#0"
+    ],
+    "capacity_increased": [],
+    "capacity_decreased": []
+  }
+}

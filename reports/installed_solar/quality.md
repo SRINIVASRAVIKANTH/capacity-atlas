@@ -21,7 +21,7 @@ Rows checked: 284,242 (284,272 systems, 6,447.5 MW)
 
 | Utility | Feeders with a published capacity | With solar on record | Solar on those feeders | All of the utility's solar |
 |---|---:|---:|---:|---:|
-| Central Hudson | 230 | 225 | 377.5 MW | 399.4 MW |
+| Central Hudson | 119 | 118 | 170.4 MW | 399.4 MW |
 | National Grid | 1,913 | 1,607 | 2,151.2 MW | 2,496.2 MW |
 
 Not placed on the map (no usable ZIP code): 278 systems, 27.2 MW. They are still in the state totals.

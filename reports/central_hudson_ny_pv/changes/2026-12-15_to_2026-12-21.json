@@ -1,0 +1,48 @@
+{
+  "source_id": "central_hudson_ny_pv",
+  "old_snapshot": "2026-12-15.parquet",
+  "new_snapshot": "2026-12-21.parquet",
+  "old_rows": 306419,
+  "new_rows": 400000,
+  "added": 258948,
+  "removed": 165367,
+  "geometry_changed": 0,
+  "capacity_increased": 0,
+  "capacity_decreased": 0,
+  "newly_analyzed": 0,
+  "analysis_removed": 13,
+  "feeders_refreshed": 0,
+  "other_attributes_changed": 1759,
+  "most_changed_columns": {
+    "DG_ConQue_REFRESH_DATE": 1759,
+    "SubBank_QueDG": 1663,
+    "SubBank_InstalledDG": 1655,
+    "SubBank_TotalDG": 1614,
+    "QUEUEDDER": 1581,
+    "InstalledDER": 1548,
+    "DG_INST_LASTHCA": 1548,
+    "Substation": 1358,
+    "Feeder": 1358,
+    "Voltage_kV": 1358
+  },
+  "feeders_losing_capacity": [],
+  "examples": {
+    "added": [
+      "100001#1",
+      "100001#2",
+      "100004#1",
+      "100004#2",
+      "100010#1"
+    ],
+    "removed": [
+      "200#0",
+      "201#0",
+      "202#0",
+      "204#0",
+      "206#0"
+    ],
+    "geometry_changed": [],
+    "capacity_increased": [],
+    "capacity_decreased": []
+  }
+}
